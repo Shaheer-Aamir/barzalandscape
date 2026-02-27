@@ -838,7 +838,12 @@ section,
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--background-color), transparent 60%) 0%, color-mix(in srgb, var(--background-color), transparent 80%) 50%, color-mix(in srgb, var(--background-color), transparent 90%) 100%);
+  background: linear-gradient(
+  135deg,
+  color-mix(in srgb, var(--background-color), transparent 40%) 0%,
+  color-mix(in srgb, var(--background-color), transparent 60%) 50%,
+  color-mix(in srgb, var(--background-color), transparent 75%) 100%
+);
   z-index: 1;
 }
 
@@ -1589,6 +1594,19 @@ section,
   font-size: 12px;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.featured-tours .tour-card .tour-image .tour-badge-2 {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #fff;
+  color: var(--accent-color);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: capitalize;
   letter-spacing: 0.5px;
 }
 
